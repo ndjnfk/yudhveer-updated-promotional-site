@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1156c9"/><stop offset="1" stop-color="#0b1f4d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g1)"/>
+  <text x="200" y="150" font-family="Poppins,Arial,sans-serif" font-size="24" font-weight="700"
+        fill="#ffffff" text-anchor="middle">Live Casino</text>
+  <text x="200" y="180" font-family="Poppins,Arial,sans-serif" font-size="13"
+        fill="rgba(255,255,255,.65)" text-anchor="middle">400 x 300</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1156c9"/><stop offset="1" stop-color="#0b1f4d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="440" rx="24" fill="url(#g)"/>
+  <circle cx="540" cy="90" r="42" fill="#e63946"/>
+  <circle cx="90" cy="360" r="42" fill="#f4a900"/>
+  <text x="320" y="215" font-family="Poppins,Arial,sans-serif" font-size="34" font-weight="700"
+        fill="#ffffff" text-anchor="middle">HERO IMAGE 2</text>
+  <text x="320" y="252" font-family="Poppins,Arial,sans-serif" font-size="16"
+        fill="rgba(255,255,255,.7)" text-anchor="middle">640 x 440 — replace me</text>
+</svg>
