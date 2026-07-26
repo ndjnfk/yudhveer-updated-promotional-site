@@ -137,6 +137,17 @@ h1, h2, h3, h4, h5, h6,
   border-bottom-color: var(--wz-border);
   box-shadow: var(--wz-shadow-md);
 }
+/* Admin-uploaded logo image (replaces the icon + text lockup when set) */
+.brand-logo {
+  height: 44px;
+  width: auto;
+  max-width: 240px;
+  object-fit: contain;
+}
+.wz-drawer .brand-logo,
+.site-footer .brand-logo {
+  height: 38px;
+}
 .brand-text {
   font-weight: 800;
   font-size: 1.4rem;

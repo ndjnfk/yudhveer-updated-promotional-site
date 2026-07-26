@@ -8,4 +8,9 @@ use Filament\Resources\Pages\CreateRecord;
 class CreateGameCategory extends CreateRecord
 {
     protected static string $resource = GameCategoryResource::class;
+
+    protected function getRedirectUrl(): string
+    {
+        return $this->getResource()::getUrl('index');
+    }
 }

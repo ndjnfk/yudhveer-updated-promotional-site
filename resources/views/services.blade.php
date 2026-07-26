@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'WINZONE — Our Services')
+@section('title', 'BSF Group — Our Services')
 
 @section('content')
 
@@ -129,7 +129,7 @@
             <div class="cta-content">
               <h3 class="fw-bold mb-2">READY TO WIN BIG?</h3>
               <p class="mb-4">
-                Join Winzone today and enjoy the best gaming experience with
+                Join BSFGroup today and enjoy the best gaming experience with
                 exclusive bonuses!
               </p>
               <div class="d-flex flex-wrap gap-3">

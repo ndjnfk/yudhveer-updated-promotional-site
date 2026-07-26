@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'WINZONE — Key Words')
+@section('title', 'BSF Group — Key Words')
 
 @section('content')
 
@@ -15,7 +15,7 @@
             <span class="text-gradient">GAME GALLERY</span>
           </h1>
           <p class="services-hero-lead">
-            Every way to play WINZONE at a glance — casino, slots, sports and
+            Every way to play BSFGroup at a glance — casino, slots, sports and
             more, all in one place.
           </p>
         </div>

@@ -3,7 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>@yield('title', 'BSFGroup — Play Big. Win Bigger.')</title>
+  <title>@yield('title', 'Welcome to BSF Group')</title>
+
+  <!-- Favicon (?v= bumps whenever the icon changes so browsers refetch it) -->
+  <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}?v=2" />
+  <link rel="shortcut icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=2" />
+  <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v=2" />
 
   <!-- Bootstrap 5 CSS -->
   <link
@@ -34,11 +39,15 @@
   <nav class="navbar sticky-top py-3">
     <div class="container">
       <a class="navbar-brand d-flex align-items-center gap-2" href="{{ route('home') }}">
-        <i class="bi bi-suit-spade-fill text-primary fs-3"></i>
-        <span class="brand-text">
-          BSFGroup
-          <small class="d-block">PLAY. WIN. REPEAT.</small>
-        </span>
+        @if ($siteSetting->logo_url)
+          <img src="{{ $siteSetting->logo_url }}" alt="BSFGroup" class="brand-logo" />
+        @else
+          <i class="bi bi-suit-spade-fill text-primary fs-3"></i>
+          <span class="brand-text">
+            BSFGroup
+            <small class="d-block">PLAY. WIN. REPEAT.</small>
+          </span>
+        @endif
       </a>
 
       <!-- Desktop (≥992px): three buttons, no centre nav links -->
@@ -71,8 +80,12 @@
   >
     <div class="offcanvas-header">
       <a class="navbar-brand d-flex align-items-center gap-2 text-white" href="{{ route('home') }}" id="sideMenuLabel">
-        <i class="bi bi-suit-spade-fill fs-3"></i>
-        <span class="fs-5 fw-bold">WINZONE</span>
+        @if ($siteSetting->logo_url)
+          <img src="{{ $siteSetting->logo_url }}" alt="BSFGroup" class="brand-logo" />
+        @else
+          <i class="bi bi-suit-spade-fill fs-3"></i>
+          <span class="fs-5 fw-bold">BSFGroup</span>
+        @endif
       </a>
       <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
     </div>
@@ -117,8 +130,12 @@
       <div class="row g-4 d-none">
         <div class="col-lg-4">
           <a class="navbar-brand d-flex align-items-center gap-2 text-white mb-3" href="{{ route('home') }}">
-            <i class="bi bi-suit-spade-fill fs-3"></i>
-            <span class="fs-4 fw-bold">WINZONE</span>
+            @if ($siteSetting->logo_url)
+              <img src="{{ $siteSetting->logo_url }}" alt="BSFGroup" class="brand-logo" />
+            @else
+              <i class="bi bi-suit-spade-fill fs-3"></i>
+              <span class="fs-4 fw-bold">BSFGroup</span>
+            @endif
           </a>
           <p>India's most trusted online gaming platform. Play responsibly — 18+ only.</p>
           <div class="d-flex gap-2">

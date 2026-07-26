@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'WINZONE — Play Big. Win Bigger.')
+@section('title', 'Welcome to BSF Group')
 
 @push('styles')
   <!-- Swiper 11 CSS -->

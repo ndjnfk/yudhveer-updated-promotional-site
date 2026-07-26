@@ -31,7 +31,7 @@ class AdminPanelProvider extends PanelProvider
             ->brandLogo(asset('images/winzone-logo.svg'))
             ->darkModeBrandLogo(asset('images/winzone-logo-dark.svg'))
             ->brandLogoHeight('2.75rem')
-            ->favicon(asset('favicon.ico'))
+            ->favicon(asset('favicon.png'))
             ->colors([
                 'primary' => Color::Amber,
             ])
